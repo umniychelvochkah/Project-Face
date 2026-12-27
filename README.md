@@ -1,31 +1,31 @@
-# Project Face
+## 🎭 Project Face v0.4.2
 
-Насколько точно ты сможешь собрать лицо знаменитости по фотографии? Подбери форму лица, глаза, нос и причёску, а затем проверь, насколько твой фоторобот похож на оригинал.
+Can you recreate a celebrity's face from a photograph?
+Customize facial features, experiment with different looks, and get as close to the original as possible!
 
-В версии **0.4.2** — 202 портрета и пять степеней сложности. Среди героев есть актёры, музыканты, спортсмены и учёные.
+### 🎮 Game Features
 
-## Скачать игру для Windows
+- 202 celebrity portraits
+- 5 difficulty levels
+- Detailed facial feature customization
+- Facial similarity scoring system
+- Time-limited challenges
 
-Открой **Releases** на странице репозитория, выбери выпуск **Project Face 0.4.2** и раскрой раздел **Assets**. Скачай один из двух файлов:
+### 📥 Download
 
-| Файл | Как запустить |
+| File | Description |
 | --- | --- |
-| `Project-Face-Setup-0.4.2.exe` | **С установкой.** Открой файл и следуй инструкциям установщика. |
-| `Project-Face-0.4.2.exe` | **Без установки.** Сохрани файл в удобную папку и запусти его напрямую. Для этой сборки нужна Windows x64. |
+| Project-Face-Setup-0.4.2.exe | Installer (Recommended) |
+| Project-Face-0.4.2.exe | Portable version (No installation required) |
+| SHA256SUMS.txt | SHA-256 file checksums |
 
-Архивы **Source code** формирует GitHub. В них нет исполняемого файла игры.
+### 💻 Platform
 
-Обе сборки не подписаны цифровым сертификатом, поэтому Windows может показать предупреждение о неизвестном издателе. Контрольные суммы файлов указаны в `SHA256SUMS.txt` в разделе **Assets**.
+- Windows x64
 
-## Сообщить об ошибке
+### 🐛 Feedback & Bug Reports
 
-Открой **Issues → New issue**. Укажи версию Windows, какой файл ты скачал и что нужно сделать, чтобы повторить ошибку. Если проблема возникла на определённом портрете, напиши, на каком именно.
+Found a bug or have a suggestion?
+Feel free to open an issue in the Issues tab.
 
-## Авторы и лицензии
-
-Игра создана на [Godot Engine](https://godotengine.org/license/). Этот репозиторий предназначен для распространения готовых сборок. Исходный проект игры здесь не опубликован.
-
-- [Авторы фотографий и лицензии деталей фоторобота](PHOTO_CREDITS.txt)
-- [Сторонние компоненты и их лицензии](THIRD_PARTY.txt)
-
-Условия использования сторонних материалов указаны отдельно для каждого источника. Упоминание человека в игре не означает, что этот человек поддерживает проект.
+Thank you for playing Project Face! ❤️
