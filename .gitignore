@@ -1,0 +1,23 @@
+# Godot editor cache and local export settings
+.godot/
+.import/
+export_credentials.cfg
+/android/
+/build/
+
+# Local installer toolchain and build output
+/installer/vendor/
+*.exe
+*.pck
+*.apk
+*.aab
+*.log
+*.zip
+
+# Local signing files and environment settings
+*.keystore
+*.jks
+*.pfx
+*.p12
+.env
+.env.*
