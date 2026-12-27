@@ -1,0 +1,889 @@
+PROJECT FACE — PHOTO CREDITS / ИСТОЧНИКИ ФОТОГРАФИЙ
+
+Reference portraits: cropped, resized and re-encoded. Composite PNG parts: aligned, masked, mirrored, retouched and color adjusted. Each adapted image is distributed under the license indicated for its source, including ShareAlike where applicable. Public domain status is as indicated on Wikimedia Commons. No endorsement is implied.
+Фотографии кадрированы и масштабированы. Детали фоторобота: маскирование, ретушь, отражение и цветокоррекция. Для каждой переработанной иллюстрации действует лицензия её источника, включая ShareAlike.
+
+0.4 — Additional adapted layers (indices in each list correspond to successive files):
+eye/sclera/iris/brow/nose 3–15: portraits 1, 2, 3, 5, 11, 13, 22, 23, 24, 39, 44, 45, 47.
+mouth 3–15: portraits 1, 2, 3, 7, 9, 11, 22, 37, 39, 49, 63, 67, 204.
+hair 10–15: portraits 11, 23, 45, 63, 39, 67. Beard textures: 23 and 47. Mustache textures: 24, 59 and 23.
+See numbered entries below for authors, license versions, terms and original files. Composite beard/mustache adaptations under CC BY-SA 4.0. Outfit and glasses layers are original rendered materials, not photos.
+
+ADAPTED PNG LAYER LICENSES / ЛИЦЕНЗИИ ПЕРЕРАБОТАННЫХ PNG-СЛОЁВ:
+CC BY-SA 4.0 — portraits 6, 7, 13, 24, 44, 45, 47 (Brad Pitt, Angelina Jolie, Keanu Reeves, Pedro Pascal, Cate Blanchett, Kate Winslet, Daniel Radcliffe).
+CC BY-SA 3.0 — portrait 22 (Gal Gadot). CC BY-SA 2.0 — portrait 23 (Jason Momoa).
+Public domain — portraits 204 and 208 (NASA).
+Адаптированные слои распространяются на условиях соответствующих лицензий; атрибуция авторов обязательна, для CC BY-SA применяется ShareAlike.
+
+1. Leonardo DiCaprio: LeoPTABFI191125-28 (cropped).jpg
+Raph_PH — CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+https://commons.wikimedia.org/wiki/File:LeoPTABFI191125-28_%28cropped%29.jpg
+
+2. Vladimir Putin: Vladimir Putin (2026 02 23) (cropped).jpg
+Kremlin.ru — CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+https://commons.wikimedia.org/wiki/File:Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg
+
+3. Donald Trump: Official Presidential Portrait of President Donald J. Trump (2025).jpg
+Daniel Torok — Public domain
+https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg
+
+4. Meryl Streep: Meryl Streep- Press conference for the film "The Devil Wears Prada 2" - 55194765350 (cropped1).jpg
+Ministry of culture, sports and Tourism- Lee Jeong-woo — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Meryl_Streep-_Press_conference_for_the_film_%22The_Devil_Wears_Prada_2%22_-_55194765350_%28cropped1%29.jpg
+
+5. Morgan Freeman: Morgan Freeman at The Pentagon on 2 August 2023 - 230802-D-PM193-3363 (cropped).jpg
+U.S. Secretary of Defense — Public domain
+https://commons.wikimedia.org/wiki/File:Morgan_Freeman_at_The_Pentagon_on_2_August_2023_-_230802-D-PM193-3363_%28cropped%29.jpg
+
+6. Brad Pitt: Brad Pitt-69858.jpg
+Harald Krichel — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Brad_Pitt-69858.jpg
+PNG: head / age / neck / eye0 / iris0 / sclera0 / brow0 / nose0 / nose1 / mouth0 / hair3
+
+7. Angelina Jolie: Angelina Jolie-643531 (cropped).jpg
+Harald Krichel — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Angelina_Jolie-643531_%28cropped%29.jpg
+PNG: eye1 / iris1 / sclera1 / brow1 / nose2
+
+8. Tom Cruise: Tom Cruise at 53rd Saturn Awards 2026-01.jpg
+Kevin Paul — CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+https://commons.wikimedia.org/wiki/File:Tom_Cruise_at_53rd_Saturn_Awards_2026-01.jpg
+
+9. Scarlett Johansson: Scarlett Johansson-8588.jpg
+Harald Krichel — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Scarlett_Johansson-8588.jpg
+
+10. Robert Downey Jr.: RobertDowneyJr-byPhilipRomano7 (cropped).jpg
+PhilipRomano — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:RobertDowneyJr-byPhilipRomano7_%28cropped%29.jpg
+
+11. Chris Hemsworth: Chris Hemsworth - Crime 101.jpg
+Kevin Paul — CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+https://commons.wikimedia.org/wiki/File:Chris_Hemsworth_-_Crime_101.jpg
+
+12. Emma Watson: Emma Watson 2013.jpg
+Georges Biard — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+https://commons.wikimedia.org/wiki/File:Emma_Watson_2013.jpg
+
+13. Keanu Reeves: Keanu Reeves at TIFF 2025 02 (Cropped).jpg
+Gabriel Hutchinson — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Keanu_Reeves_at_TIFF_2025_02_%28Cropped%29.jpg
+PNG: hair5
+
+14. Will Smith: TechCrunch Disrupt San Francisco 2019 - Day 1 (48834070763) (cropped).jpg
+TechCrunch — CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+https://commons.wikimedia.org/wiki/File:TechCrunch_Disrupt_San_Francisco_2019_-_Day_1_%2848834070763%29_%28cropped%29.jpg
+
+15. Denzel Washington: Denzel Washington at the 2025 Cannes Film Festival.jpg
+Gabriel Hutchinson — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Denzel_Washington_at_the_2025_Cannes_Film_Festival.jpg
+
+16. Tom Hanks: TomHanksPrincEdw031223 (11 of 41) (cropped).jpg
+Raph_PH — CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+https://commons.wikimedia.org/wiki/File:TomHanksPrincEdw031223_%2811_of_41%29_%28cropped%29.jpg
+
+17. Julia Roberts: Julia Roberts 2025.jpg
+Colleen Sturtevant — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Julia_Roberts_2025.jpg
+
+18. Nicole Kidman: MKr384262 Nicole Kidman (Women In Motion, Cannes 2025).jpg
+Martin Kraft — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:MKr384262_Nicole_Kidman_%28Women_In_Motion%2C_Cannes_2025%29.jpg
+
+19. Margot Robbie: Margot Robbie Wuthering Heights premiere (cropped).jpg
+Ondine Goat — CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+https://commons.wikimedia.org/wiki/File:Margot_Robbie_Wuthering_Heights_premiere_%28cropped%29.jpg
+
+20. Ryan Gosling: GoslingBFI081223 (22 of 30) (53388157347) (cropped).jpg
+Raph_PH — CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+https://commons.wikimedia.org/wiki/File:GoslingBFI081223_%2822_of_30%29_%2853388157347%29_%28cropped%29.jpg
+
+21. Ryan Reynolds: Deadpool 2 Japan Premiere Red Carpet Ryan Reynolds (cropped).jpg
+Dick Thomas Johnson from Tokyo, Japan — CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+https://commons.wikimedia.org/wiki/File:Deadpool_2_Japan_Premiere_Red_Carpet_Ryan_Reynolds_%28cropped%29.jpg
+
+22. Gal Gadot: Gal Gadot by Gage Skidmore 3.jpg
+Gage Skidmore — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+https://commons.wikimedia.org/wiki/File:Gal_Gadot_by_Gage_Skidmore_3.jpg
+PNG: hair7 / hair9
+
+23. Jason Momoa: Jason Momoa (43055621224) (cropped).jpg
+Gage Skidmore from Peoria, AZ, United States of America — CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0
+https://commons.wikimedia.org/wiki/File:Jason_Momoa_%2843055621224%29_%28cropped%29.jpg
+PNG: beard / goatee
+
+24. Pedro Pascal: Pedro Pascal at the 2026 New York Film Festival-042.jpg
+Bryan Berlin — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Pedro_Pascal_at_the_2026_New_York_Film_Festival-042.jpg
+PNG: hair4 / mustache
+
+25. Timothée Chalamet: Timothée Chalamet-63482 (cropped).jpg
+Harald Krichel — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Timoth%C3%A9e_Chalamet-63482_%28cropped%29.jpg
+
+26. Anne Hathaway: AnneHathaway-byPhilipRomano-Crop.jpg
+PhilipRomano — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:AnneHathaway-byPhilipRomano-Crop.jpg
+
+27. Natalie Portman: NataliePortman.jpg
+Colleen Sturtevant — CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+https://commons.wikimedia.org/wiki/File:NataliePortman.jpg
+
+28. Charlize Theron: CharlizeTheron-byPhilipRomano2.jpg
+PhilipRomano — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:CharlizeTheron-byPhilipRomano2.jpg
+
+29. Samuel L. Jackson: SamuelLJackson.jpg
+Philip Romano — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:SamuelLJackson.jpg
+
+30. Anthony Hopkins: Anthony Hopkins Red Sea Festival 2025 Portrait (cropped).jpg
+Omar David Sandoval Sida — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Anthony_Hopkins_Red_Sea_Festival_2025_Portrait_%28cropped%29.jpg
+
+31. Al Pacino: Al Pacino - Killing Castro - Q&A - Tribeca 2026 - by @JJxFile-23 (cropped).jpg
+Jorge Jaramillo (fl. 2018–) / Jorge Jaramillo | @JJxFile — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Al_Pacino_-_Killing_Castro_-_Q%26A_-_Tribeca_2026_-_by_%40JJxFile-23_%28cropped%29.jpg
+
+32. Robert De Niro: Robert de Niro Cannes Film Festival (3x4 cropped).jpg
+Harald Krichel — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Robert_de_Niro_Cannes_Film_Festival_%283x4_cropped%29.jpg
+
+33. Clint Eastwood: Clint Eastwood visits MCB Camp Pendleton (1) (cropped).jpg
+Lance Cpl. Melissa I. Ugalde — Public domain
+https://commons.wikimedia.org/wiki/File:Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg
+
+34. Jack Nicholson: Jack Nicholson 2002.jpg
+Georges Biard — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+https://commons.wikimedia.org/wiki/File:Jack_Nicholson_2002.jpg
+
+35. Jim Carrey: Jim Carrey 2020 cropped.jpg
+SHOWTIME — CC BY 3.0 https://creativecommons.org/licenses/by/3.0
+https://commons.wikimedia.org/wiki/File:Jim_Carrey_2020_cropped.jpg
+
+36. Adam Sandler: Jackie Sandler Adam Sandler Jay Kelly-36 (3x4).jpg
+Bryan Berlin — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Jackie_Sandler_Adam_Sandler_Jay_Kelly-36_%283x4%29.jpg
+
+37. Eddie Murphy: Eddie Murphy by David Shankbone.jpg
+David Shankbone — Public domain
+https://commons.wikimedia.org/wiki/File:Eddie_Murphy_by_David_Shankbone.jpg
+
+38. Kevin Hart: Kevin Hart 2014 (cropped 2).jpg
+Eva Rinaldi — CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0
+https://commons.wikimedia.org/wiki/File:Kevin_Hart_2014_%28cropped_2%29.jpg
+
+39. Rowan Atkinson: Rowan Atkinson, 2011.jpg
+Eva Rinaldi — CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0
+https://commons.wikimedia.org/wiki/File:Rowan_Atkinson%2C_2011.jpg
+
+40. Jackie Chan: Jackie Chan (3x4 cropped).jpg
+Segolene Liger — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Jackie_Chan_%283x4_cropped%29.jpg
+
+41. Danny DeVito: Danny DeVito cropped and edited for brightness.jpg
+Gage Skidmore [CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)], via Wikimedia Commons — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+https://commons.wikimedia.org/wiki/File:Danny_DeVito_cropped_and_edited_for_brightness.jpg
+
+42. Dwayne Johnson: Dwayne Johnson-1764 (4x5 cropped with moderate headroom).jpg
+Harald Krichel — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Dwayne_Johnson-1764_%284x5_cropped_with_moderate_headroom%29.jpg
+
+43. Zendaya: Zendaya-byPhilipRomano.jpg
+PhilipRomano — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Zendaya-byPhilipRomano.jpg
+
+44. Cate Blanchett: Cate Blanchett-63298 (cropped 2).jpg
+Harald Krichel — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Cate_Blanchett-63298_%28cropped_2%29.jpg
+PNG: mouth2 / hair6
+
+45. Kate Winslet: KateWinslet (cropped).jpg
+Colleen Sturtevant — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:KateWinslet_%28cropped%29.jpg
+PNG: mouth1
+
+46. Daniel Craig: Daniel Craig TIFF 2025 Red Carpet (cropped).jpg
+Max Surprenant — CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+https://commons.wikimedia.org/wiki/File:Daniel_Craig_TIFF_2025_Red_Carpet_%28cropped%29.jpg
+
+47. Daniel Radcliffe: DanielRadcliffe-byPhilipRomano.jpg
+PhilipRomano — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:DanielRadcliffe-byPhilipRomano.jpg
+PNG: hair8
+
+48. Emma Stone: Emma Stone at the 2025 Venice Film Festival-6313 (cropped).jpg
+Harald Krichel — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Emma_Stone_at_the_2025_Venice_Film_Festival-6313_%28cropped%29.jpg
+
+49. Jennifer Lawrence: Jennifer Lawrence, Cannes Film Festival 2025.jpg
+Ciné Zooms 2 — CC BY 3.0 https://creativecommons.org/licenses/by/3.0
+https://commons.wikimedia.org/wiki/File:Jennifer_Lawrence%2C_Cannes_Film_Festival_2025.jpg
+
+50. Matt Damon: MattDamon-byPhilipRomano2.jpg
+PhilipRomano — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:MattDamon-byPhilipRomano2.jpg
+
+51. Ben Affleck: Ben Affleck at 83rd Venice International Film Festival-1 (cropped).jpg
+LucaFazPhoto — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Ben_Affleck_at_83rd_Venice_International_Film_Festival-1_%28cropped%29.jpg
+
+52. George Clooney: George Clooney Jay Kelly-19 (cropped).jpg
+Bryan Berlin — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:George_Clooney_Jay_Kelly-19_%28cropped%29.jpg
+
+53. Sandra Bullock: Sandra Bullock at The Egyptian Theatre 2024.jpg
+Kevin Paul — CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+https://commons.wikimedia.org/wiki/File:Sandra_Bullock_at_The_Egyptian_Theatre_2024.jpg
+
+54. Halle Berry: Halle Berry-1910.jpg
+Harald Krichel — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Halle_Berry-1910.jpg
+
+55. Viola Davis: Viola Davis 2026 (cropped).jpg
+Maryland GovPics — CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+https://commons.wikimedia.org/wiki/File:Viola_Davis_2026_%28cropped%29.jpg
+
+56. Idris Elba: Idris Elba A House of Dynamite-21 (cropped).jpg
+Bryan Berlin — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Idris_Elba_A_House_of_Dynamite-21_%28cropped%29.jpg
+
+57. Michael B. Jordan: Michael B Jordan - Sinners (cropped).jpg
+Kevin Paul — CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+https://commons.wikimedia.org/wiki/File:Michael_B_Jordan_-_Sinners_%28cropped%29.jpg
+
+58. Joaquin Phoenix: Joaquin Phoenix-64908 (cropped).jpg
+Harald Krichel — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Joaquin_Phoenix-64908_%28cropped%29.jpg
+
+59. Christian Bale: Christian Bale-7837.jpg
+Harald Krichel — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Christian_Bale-7837.jpg
+
+60. Heath Ledger: Heath Ledger (2).jpg
+Howie — CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0
+https://commons.wikimedia.org/wiki/File:Heath_Ledger_%282%29.jpg
+
+61. Robin Williams: Robin Williams 1996 (cropped) 2.jpg
+Kingkongphoto & www.celebrity-photos.com from Laurel, Maryland, USA — CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0
+https://commons.wikimedia.org/wiki/File:Robin_Williams_1996_%28cropped%29_2.jpg
+
+62. Whoopi Goldberg: WhoopiGoldberg-byPhilipRomano2.jpg
+PhilipRomano — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:WhoopiGoldberg-byPhilipRomano2.jpg
+
+63. Adele: Adele 2016.jpg
+Marc E. — CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+https://commons.wikimedia.org/wiki/File:Adele_2016.jpg
+
+64. Freddie Mercury: Freddie Mercury performing in New Haven, CT, November 1977.jpg
+Carl Lender — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+https://commons.wikimedia.org/wiki/File:Freddie_Mercury_performing_in_New_Haven%2C_CT%2C_November_1977.jpg
+
+65. Taylor Swift: Taylor Swift at the 2023 MTV Video Music Awards (3).png
+iHeartRadioCA — CC BY 3.0 https://creativecommons.org/licenses/by/3.0
+https://commons.wikimedia.org/wiki/File:Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_%283%29.png
+
+66. Ed Sheeran: Ed Sheeran 2022 (3x4 crop).jpg
+Number 10 — CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+https://commons.wikimedia.org/wiki/File:Ed_Sheeran_2022_%283x4_crop%29.jpg
+
+67. Beyoncé: Beyoncé - Tottenham Hotspur Stadium - 1st June 2023 (10 of 118) (52946364598) (best crop).jpg
+Raph_PH — CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+https://commons.wikimedia.org/wiki/File:Beyonc%C3%A9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_%2810_of_118%29_%2852946364598%29_%28best_crop%29.jpg
+
+68. Michael Jackson: Michael Jackson 1983 (3x4 cropped) (contrast).jpg
+Matthew Rolston; Distributed by Epic Records — Public domain
+https://commons.wikimedia.org/wiki/File:Michael_Jackson_1983_%283x4_cropped%29_%28contrast%29.jpg
+
+69. Lady Gaga: Lady Gaga at Joe Biden's inauguration (cropped 5).jpg
+Carlos M. Vazquez II — CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+https://commons.wikimedia.org/wiki/File:Lady_Gaga_at_Joe_Biden%27s_inauguration_%28cropped_5%29.jpg
+
+70. Elton John: EltonDocBFILFF101024 (4 of 17) (cropped).jpg
+Raph_PH — CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+https://commons.wikimedia.org/wiki/File:EltonDocBFILFF101024_%284_of_17%29_%28cropped%29.jpg
+
+71. Snoop Dogg: Snoop Dogg, WrestleMania XL (cropped) (cropped).jpg
+Diego Serrano — CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+https://commons.wikimedia.org/wiki/File:Snoop_Dogg%2C_WrestleMania_XL_%28cropped%29_%28cropped%29.jpg
+
+72. Billie Eilish: BillieEilishO2140725-39 - 54665577407 (cropped).jpg
+Raph_PH — CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+https://commons.wikimedia.org/wiki/File:BillieEilishO2140725-39_-_54665577407_%28cropped%29.jpg
+
+73. David Bowie: David-Bowie Chicago 2002-08-08 photoby Adam-Bielawski-cropped.jpg
+Adam Bielawski — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+https://commons.wikimedia.org/wiki/File:David-Bowie_Chicago_2002-08-08_photoby_Adam-Bielawski-cropped.jpg
+
+74. Rihanna: Rihanna Fenty 2018.png
+SIGMA — CC BY 3.0 https://creativecommons.org/licenses/by/3.0
+https://commons.wikimedia.org/wiki/File:Rihanna_Fenty_2018.png
+
+75. Drake: Drake at The Carter Effect 2017 (36818935200) (cropped).jpg
+GabboT — CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0
+https://commons.wikimedia.org/wiki/File:Drake_at_The_Carter_Effect_2017_%2836818935200%29_%28cropped%29.jpg
+
+76. Ariana Grande: ArianaGrande-byPhilipRomano6 (crop 1).jpg
+PhilipRomano — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:ArianaGrande-byPhilipRomano6_%28crop_1%29.jpg
+
+77. Bruno Mars: BrunoMars24KMagicWorldTourLive (cropped).jpg
+slgckgc — CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+https://commons.wikimedia.org/wiki/File:BrunoMars24KMagicWorldTourLive_%28cropped%29.jpg
+
+78. Shakira: 2023-11-16 Gala de los Latin Grammy, 03 (cropped)02.jpg
+Junta de Andalucía — CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0
+https://commons.wikimedia.org/wiki/File:2023-11-16_Gala_de_los_Latin_Grammy%2C_03_%28cropped%2902.jpg
+
+79. Jennifer Lopez: Jennifer Lopez at the 2025 Sundance Film Festival (cropped 3).jpg
+Everwest — CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+https://commons.wikimedia.org/wiki/File:Jennifer_Lopez_at_the_2025_Sundance_Film_Festival_%28cropped_3%29.jpg
+
+80. Selena Gomez: Selena Gomez at the 2024 Toronto International Film Festival 10 (cropped).jpg
+Frank Sun — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Selena_Gomez_at_the_2024_Toronto_International_Film_Festival_10_%28cropped%29.jpg
+
+81. Demi Lovato: Demi Lovato (Red carpet) - Global Citizen Festival Hamburg 06 (cropped).jpg
+Frank Schwichtenberg — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Demi_Lovato_%28Red_carpet%29_-_Global_Citizen_Festival_Hamburg_06_%28cropped%29.jpg
+
+82. Miley Cyrus: Miley Cyrus Primavera19 -226 (48986293772) (cropped).jpg
+Raphael Pour-Hashemi — CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+https://commons.wikimedia.org/wiki/File:Miley_Cyrus_Primavera19_-226_%2848986293772%29_%28cropped%29.jpg
+
+83. Justin Bieber: P20260719DT-1213 President Donald J. Trump and First Lady Melania Trump attend the FIFA World Cup Final (cropped 2).jpg
+Daniel Torok — Public domain
+https://commons.wikimedia.org/wiki/File:P20260719DT-1213_President_Donald_J._Trump_and_First_Lady_Melania_Trump_attend_the_FIFA_World_Cup_Final_%28cropped_2%29.jpg
+
+84. Harry Styles: HarryStylesWembley170623 (65 of 93) (52982678051) (cropped 2).jpg
+Raph_PH — CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+https://commons.wikimedia.org/wiki/File:HarryStylesWembley170623_%2865_of_93%29_%2852982678051%29_%28cropped_2%29.jpg
+
+85. Dua Lipa: Dua Lipa-69798 (cropped).jpg
+Harald Krichel — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Dua_Lipa-69798_%28cropped%29.jpg
+
+86. Rosalía: 27th Latin GRAMMY Awards - Red Carpet 0275 - Rosalía Vila Tobella (cropped 2).jpg
+Jorge Jaramillo (fl. 2018–) / Jorge Jaramillo | @JJxFile — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:27th_Latin_GRAMMY_Awards_-_Red_Carpet_0275_-_Rosal%C3%ADa_Vila_Tobella_%28cropped_2%29.jpg
+
+87. Bad Bunny: Bad Bunny 2019 by Glenn Francis (cropped).jpg
+Toglenn — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Bad_Bunny_2019_by_Glenn_Francis_%28cropped%29.jpg
+
+88. The Weeknd: The Weeknd Portrait by Brian Ziff.jpg
+Brian Ziff — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:The_Weeknd_Portrait_by_Brian_Ziff.jpg
+
+89. Post Malone: Post Malone July 2021 (cropped).jpg
+Chrisallmeid — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Post_Malone_July_2021_%28cropped%29.jpg
+
+90. Eminem: Eminem 2021 Color Corrected.jpg
+Brendan_linden — CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+https://commons.wikimedia.org/wiki/File:Eminem_2021_Color_Corrected.jpg
+
+91. Jay-Z: Jay-Z meets with New York Senate Majority Leader in Albany (cropped).webp
+Photo Courtesy of NYS Senate Media Services — CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+https://commons.wikimedia.org/wiki/File:Jay-Z_meets_with_New_York_Senate_Majority_Leader_in_Albany_%28cropped%29.webp
+
+92. Kanye West: Kanye West at the 2009 Tribeca Film Festival (crop 2).jpg
+David Shankbone — Public domain
+https://commons.wikimedia.org/wiki/File:Kanye_West_at_the_2009_Tribeca_Film_Festival_%28crop_2%29.jpg
+
+93. Kendrick Lamar: KendrickSZASPurs230725-144 (cropped) desaturated.jpg
+Raph_PH — CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+https://commons.wikimedia.org/wiki/File:KendrickSZASPurs230725-144_%28cropped%29_desaturated.jpg
+
+94. Nicki Minaj: Nicki Minaj 2025 (3x4 cropped).jpg
+Gage Skidmore from Surprise, AZ, United States of America — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Nicki_Minaj_2025_%283x4_cropped%29.jpg
+
+95. Cardi B: Cardi B at 2026 Essence Festival of Culture 02 (cropped) (cropped).jpg
+Runawaymo — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Cardi_B_at_2026_Essence_Festival_of_Culture_02_%28cropped%29_%28cropped%29.jpg
+
+96. Travis Scott: TravisScott-byPhilipRomano (cropped).jpg
+PhilipRomano — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:TravisScott-byPhilipRomano_%28cropped%29.jpg
+
+97. Ozzy Osbourne: Ozzy Osbourne in 1970 (medium-sized crop).jpg
+Warner Bros. Records — Public domain
+https://commons.wikimedia.org/wiki/File:Ozzy_Osbourne_in_1970_%28medium-sized_crop%29.jpg
+
+98. Mick Jagger: RStonesHydePark030722 (49 of 125) (52193656268) (cropped).jpg
+Raph_PH — CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+https://commons.wikimedia.org/wiki/File:RStonesHydePark030722_%2849_of_125%29_%2852193656268%29_%28cropped%29.jpg
+
+99. Paul McCartney: MaccaLyricsRFH051121 (15 of 18) (updated) (cropped).jpg
+Raph_PH — CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+https://commons.wikimedia.org/wiki/File:MaccaLyricsRFH051121_%2815_of_18%29_%28updated%29_%28cropped%29.jpg
+
+100. Ringo Starr: ARTIST INTERVIEW - Ringo Starr (Former the Beatles) exclusive interview 0-14 screenshot (portrait crop).jpg
+dearMoon — CC BY 3.0 https://creativecommons.org/licenses/by/3.0
+https://commons.wikimedia.org/wiki/File:ARTIST_INTERVIEW_-_Ringo_Starr_%28Former_the_Beatles%29_exclusive_interview_0-14_screenshot_%28portrait_crop%29.jpg
+
+101. Bob Dylan: DylanYoungKilkenny140719v2 (50 of 52) (52246124397) (cropped) (cropped).jpg
+Raph_PH — CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+https://commons.wikimedia.org/wiki/File:DylanYoungKilkenny140719v2_%2850_of_52%29_%2852246124397%29_%28cropped%29_%28cropped%29.jpg
+
+102. Madonna: MadonnaO2171023 (97 of 133) (53269593787) (cropped).jpg
+Raph_PH — CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+https://commons.wikimedia.org/wiki/File:MadonnaO2171023_%2897_of_133%29_%2853269593787%29_%28cropped%29.jpg
+
+103. Prince: Prince promo picture (1988; cropped and retouched).png
+Unknown author, based on File:Prince promo picture (1988; cropped).png — Public domain
+https://commons.wikimedia.org/wiki/File:Prince_promo_picture_%281988%3B_cropped_and_retouched%29.png
+
+104. Whitney Houston: Whitney Houston (cropped3).JPEG
+PH2 Mark Kettenhofen — Public domain
+https://commons.wikimedia.org/wiki/File:Whitney_Houston_%28cropped3%29.JPEG
+
+105. Mariah Carey: Mariah Carey Library of Congress 2023 1 Cropped 3.png
+Shawn Miller — Public domain
+https://commons.wikimedia.org/wiki/File:Mariah_Carey_Library_of_Congress_2023_1_Cropped_3.png
+
+106. Celine Dion: Céline Dion. La Plenitude Arena, París. 2026. 06 (cropped).jpg
+Dionheart — CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+https://commons.wikimedia.org/wiki/File:C%C3%A9line_Dion._La_Plenitude_Arena%2C_Par%C3%ADs._2026._06_%28cropped%29.jpg
+
+107. Cher: Cher in 2019 cropped.jpg
+Raph_PH — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Cher_in_2019_cropped.jpg
+
+108. Tina Turner: Tina Turner Breaks All the Rules.png
+HBO — Public domain
+https://commons.wikimedia.org/wiki/File:Tina_Turner_Breaks_All_the_Rules.png
+
+109. Aretha Franklin: Aretha Franklin 1968.jpg
+Atlantic Records (Life time: Published before 1978 without a copyright notice) — Public domain
+https://commons.wikimedia.org/wiki/File:Aretha_Franklin_1968.jpg
+
+110. Bob Marley: Bob Marley circa 1976 (cropped).jpg
+Not credited — Public domain
+https://commons.wikimedia.org/wiki/File:Bob_Marley_circa_1976_%28cropped%29.jpg
+
+111. Elvis Presley: Elvis Presley promoting Jailhouse Rock.jpg
+Metro-Goldwyn-Mayer, Inc. Reproduction Number: LC-USZ6-2067 Location: NYWTS -- BIOG — Public domain
+https://commons.wikimedia.org/wiki/File:Elvis_Presley_promoting_Jailhouse_Rock.jpg
+
+112. Frank Sinatra: Frank Sinatra (1957 studio portrait close-up).jpg
+English: Photograph by Capitol Records, per a credit found in the 1959 edition of the International Celebrity Register at page 696. No known source credits an individual photographer. — Public domain
+https://commons.wikimedia.org/wiki/File:Frank_Sinatra_%281957_studio_portrait_close-up%29.jpg
+
+113. Cristiano Ronaldo: Cristiano Ronaldo Croatia v Portugal 2 July 2026-075 (cropped).jpg
+Bryan Berlin — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_%28cropped%29.jpg
+
+114. Lionel Messi: Leo Messi Argentina v Egypt 7 July 2026-1.jpg
+Bryan Berlin — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg
+
+115. Novak Djokovic: Novak Djokovic Paris 2024 Olympic Games (cropped).jpg
+Andymiah — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Novak_Djokovic_Paris_2024_Olympic_Games_%28cropped%29.jpg
+
+116. Rafael Nadal: Rafael Nadal en 2024 (cropped).jpg
+Barcex — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Rafael_Nadal_en_2024_%28cropped%29.jpg
+
+117. Roger Federer: Roger Federer 2015 (cropped).jpg
+Tatiana from Moscow, Russia — CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0
+https://commons.wikimedia.org/wiki/File:Roger_Federer_2015_%28cropped%29.jpg
+
+118. Serena Williams: Serena-Smiling-2020.png
+AndrewHenkelman — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Serena-Smiling-2020.png
+
+119. Venus Williams: Venus Williams (2025 DC Open) crop.jpg
+Hameltion — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Venus_Williams_%282025_DC_Open%29_crop.jpg
+
+120. Tiger Woods: President Donald Trump hosts a reception honoring Black History Month (54341713089) (cropped).jpg
+The White House — Public domain
+https://commons.wikimedia.org/wiki/File:President_Donald_Trump_hosts_a_reception_honoring_Black_History_Month_%2854341713089%29_%28cropped%29.jpg
+
+121. Usain Bolt: 25th Laureus World Sports Awards - Red Carpet - Usain Bolt - 240422 190142 (cropped).jpg
+Barcex — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Usain_Bolt_-_240422_190142_%28cropped%29.jpg
+
+122. Michael Jordan: Michael Jordan in 2014.jpg
+DOD photo by D. Myles Cullen — Public domain
+https://commons.wikimedia.org/wiki/File:Michael_Jordan_in_2014.jpg
+
+123. LeBron James: LeBron James (51959977144) (cropped2).jpg
+Erik Drost — CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+https://commons.wikimedia.org/wiki/File:LeBron_James_%2851959977144%29_%28cropped2%29.jpg
+
+124. Kobe Bryant: KBryant8.jpg
+Kobe_Bryant_8.jpg: *Kobe_Bryant_7144.jpg: Sgt. Joseph A. Lee derivative work: JoeJohnson2 (talk) derivative work: JoeJohnson2 (talk) — Public domain
+https://commons.wikimedia.org/wiki/File:KBryant8.jpg
+
+125. Shaquille O'Neal: TechCrunch Disrupt 2023 - Day 1 (cropped).jpg
+TechCrunch — CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+https://commons.wikimedia.org/wiki/File:TechCrunch_Disrupt_2023_-_Day_1_%28cropped%29.jpg
+
+126. Tom Brady: 25th Laureus World Sports Awards - Red Carpet - Tom Brady - 240422 191334 (cropped) (cropped).jpg
+Barcex — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Tom_Brady_-_240422_191334_%28cropped%29_%28cropped%29.jpg
+
+127. David Beckham: David Beckham UNICEF (cropped2).jpg
+Soccer Aid for Unicef — CC BY 3.0 https://creativecommons.org/licenses/by/3.0
+https://commons.wikimedia.org/wiki/File:David_Beckham_UNICEF_%28cropped2%29.jpg
+
+128. Zlatan Ibrahimović: Zlatan Ibrahimović nyc.jpg
+Colleen Sturtevant — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Zlatan_Ibrahimovi%C4%87_nyc.jpg
+
+129. Kylian Mbappé: Kylian Mbappe France v Senegal 16 June 2026-391 (cropped).jpg
+Bryan Berlin — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Kylian_Mbappe_France_v_Senegal_16_June_2026-391_%28cropped%29.jpg
+
+130. Neymar: Neymar Junior Brazil V Morocco 13 June 2026-40.jpg
+Bryan Berlin — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Neymar_Junior_Brazil_V_Morocco_13_June_2026-40.jpg
+
+131. Mohamed Salah: Mohamed Salah Argentina v Egypt 7 July 2026-163 (cropped).jpg
+Bryan Berlin — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Mohamed_Salah_Argentina_v_Egypt_7_July_2026-163_%28cropped%29.jpg
+
+132. Lewis Hamilton: Prime Minister Keir Starmer meets Sir Lewis Hamilton (54566928382) (cropped).jpg
+Picture by Lauren Hurley / No 10 Downing Street — OGL 3 http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3
+https://commons.wikimedia.org/wiki/File:Prime_Minister_Keir_Starmer_meets_Sir_Lewis_Hamilton_%2854566928382%29_%28cropped%29.jpg
+Contains public sector information licensed under the Open Government Licence v3.0.
+
+133. Max Verstappen: 2024-08-25 Motorsport, Formel 1, Großer Preis der Niederlande 2024 STP 3973 by Stepro (medium crop).jpg
+Steffen Prößdorf — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_%28medium_crop%29.jpg
+
+134. Conor McGregor: Conor McGregor 2025.jpeg
+U.S. Secretary of Defense — Public domain
+https://commons.wikimedia.org/wiki/File:Conor_McGregor_2025.jpeg
+
+135. Mike Tyson: Mike Tyson Photo Op GalaxyCon Austin 2023.jpg
+Super Festivals — CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+https://commons.wikimedia.org/wiki/File:Mike_Tyson_Photo_Op_GalaxyCon_Austin_2023.jpg
+
+136. Muhammad Ali: Muhammad Ali NYWTS.jpg
+Ira Rosenberg — Public domain
+https://commons.wikimedia.org/wiki/File:Muhammad_Ali_NYWTS.jpg
+
+137. Floyd Mayweather: Floyd Mayweather Jr 2011.jpg
+DEWALT POWER TOOLS FIGHT NIGHT CLUB 2010 — CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0
+https://commons.wikimedia.org/wiki/File:Floyd_Mayweather_Jr_2011.jpg
+
+138. Simone Biles: Simone Biles National Team 2024.jpg
+Ocoudis — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Simone_Biles_National_Team_2024.jpg
+
+139. Naomi Osaka: Naomi Osaka (2025 DC Open) 01 (cropped).jpg
+Hameltion — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Naomi_Osaka_%282025_DC_Open%29_01_%28cropped%29.jpg
+
+140. Maria Sharapova: Collision 2024 - VR7 1035 (53801820852) (cropped).jpg
+Collision Conf — CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+https://commons.wikimedia.org/wiki/File:Collision_2024_-_VR7_1035_%2853801820852%29_%28cropped%29.jpg
+
+141. Oleksandr Usyk: 2022 - Centre Stage EN1 4500 (52471602047) (cropped).jpg
+Web Summit — CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+https://commons.wikimedia.org/wiki/File:2022_-_Centre_Stage_EN1_4500_%2852471602047%29_%28cropped%29.jpg
+
+142. Wladimir Klitschko: Volodymyr Klychko (Vladimir Klitschko) of Ukraine at the 59th Munich Security Conference in Munich on 17 February 2023 - (cropped).jpg
+MSC/Kuhlmann — CC BY 3.0 de https://creativecommons.org/licenses/by/3.0/de/deed.en
+https://commons.wikimedia.org/wiki/File:Volodymyr_Klychko_%28Vladimir_Klitschko%29_of_Ukraine_at_the_59th_Munich_Security_Conference_in_Munich_on_17_February_2023_-_%28cropped%29.jpg
+
+143. Stephen Curry: Stephen Curry, Olympic Games 2024 (cropped).jpg
+Clément Bardot — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Stephen_Curry%2C_Olympic_Games_2024_%28cropped%29.jpg
+
+144. Kevin Durant: Kevin Durant, Paris 2024 (cropped).jpg
+Clément Bardot — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Kevin_Durant%2C_Paris_2024_%28cropped%29.jpg
+
+145. Giannis Antetokounmpo: Giannis Antetokounmpo (51915153421) (cropped).jpg
+Erik Drost — CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+https://commons.wikimedia.org/wiki/File:Giannis_Antetokounmpo_%2851915153421%29_%28cropped%29.jpg
+
+146. Patrick Mahomes: Patrick Mahomes (51615475056).jpg
+All-Pro Reels from District of Columbia, USA — CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0
+https://commons.wikimedia.org/wiki/File:Patrick_Mahomes_%2851615475056%29.jpg
+
+147. Alex Ovechkin: Alexander Ovechkin (49479646361) (1).jpg
+All-Pro Reels from District of Columbia, USA — CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0
+https://commons.wikimedia.org/wiki/File:Alexander_Ovechkin_%2849479646361%29_%281%29.jpg
+
+148. Sidney Crosby: Sidney Crosby 2019-01-06 1.jpg
+Michael Miller — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Sidney_Crosby_2019-01-06_1.jpg
+
+149. Carlos Alcaraz: 25th Laureus World Sports Awards - Red Carpet - Carlos Alcaraz - 240422 192324 (cropped).jpg
+Barcex — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Carlos_Alcaraz_-_240422_192324_%28cropped%29.jpg
+
+150. Iga Świątek: Iga Swiatek 2023 Cropped + Retouched.jpg
+Hameltion — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Iga_Swiatek_2023_Cropped_%2B_Retouched.jpg
+
+151. Katie Ledecky: Katie Ledecky at the 2023 Golden Goggle Awards (cropped).jpg
+Mledecky — CC0 http://creativecommons.org/publicdomain/zero/1.0/deed.en
+https://commons.wikimedia.org/wiki/File:Katie_Ledecky_at_the_2023_Golden_Goggle_Awards_%28cropped%29.jpg
+
+152. Yuzuru Hanyu: 2018 Winter Olympics - Yuzuru Hanyu (cropped).jpg
+David W. Carmichael / David W. Carmichael - davecskatingphoto.com — CC BY-SA 3.0 http://creativecommons.org/licenses/by-sa/3.0/
+https://commons.wikimedia.org/wiki/File:2018_Winter_Olympics_-_Yuzuru_Hanyu_%28cropped%29.jpg
+
+153. Cara Delevingne: Cara Delevingne at the 2026 New York Film Festival 01 infobox.jpg
+Claire Fridkin — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Cara_Delevingne_at_the_2026_New_York_Film_Festival_01_infobox.jpg
+
+154. Kendall Jenner: Kendall Jenner Venice Film Festival 2 (cropped).jpg
+Colleen Sturtevant — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Kendall_Jenner_Venice_Film_Festival_2_%28cropped%29.jpg
+
+155. Gigi Hadid: Marina Ruy Barbosa com Gigi Hadid em Paris (Gigi Hadid).jpg
+Manuela Muniz Feijó Scarpa — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Marina_Ruy_Barbosa_com_Gigi_Hadid_em_Paris_%28Gigi_Hadid%29.jpg
+
+156. Naomi Campbell: Naomi Campbell Cannes 2018.jpg
+Georges Biard — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Naomi_Campbell_Cannes_2018.jpg
+
+157. Cindy Crawford: Cindy Crawford at WWD Style Awards 2026 (cropped).jpg
+Kevin Paul — CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+https://commons.wikimedia.org/wiki/File:Cindy_Crawford_at_WWD_Style_Awards_2026_%28cropped%29.jpg
+
+158. Kate Moss: Kate Moss - Decorté advertisement (cropped2).jpg
+Crooked House Films — CC BY 3.0 https://creativecommons.org/licenses/by/3.0
+https://commons.wikimedia.org/wiki/File:Kate_Moss_-_Decort%C3%A9_advertisement_%28cropped2%29.jpg
+
+159. Tyra Banks: Tyra Banks 2018 4.png
+Juice Group — CC BY 3.0 https://creativecommons.org/licenses/by/3.0
+https://commons.wikimedia.org/wiki/File:Tyra_Banks_2018_4.png
+
+160. Heidi Klum: Heidi Klum Colleen Sturtevant Photography-3.jpg
+Colleen Sturtevant — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Heidi_Klum_Colleen_Sturtevant_Photography-3.jpg
+
+161. Gisele Bündchen: Gisele Bundchen2.jpg
+Tiago Chediak — CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+https://commons.wikimedia.org/wiki/File:Gisele_Bundchen2.jpg
+
+162. Adriana Lima: Adriana Lima at 80th Venice International Film Festival.jpg
+LucaFazPhoto — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Adriana_Lima_at_80th_Venice_International_Film_Festival.jpg
+
+163. Bella Hadid: Bella Hadid at the 2026 Cannes Film Festival 01 (cropped).jpg
+Gabriel Hutchinson — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Bella_Hadid_at_the_2026_Cannes_Film_Festival_01_%28cropped%29.jpg
+
+164. Emily Ratajkowski: Kerastase Club - Emily Ratajkowski 3.png
+Yann Tosseyn — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+https://commons.wikimedia.org/wiki/File:Kerastase_Club_-_Emily_Ratajkowski_3.png
+
+165. Kim Kardashian: Kim Kardashian West 2014.jpg
+Eva Rinaldi — CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0
+https://commons.wikimedia.org/wiki/File:Kim_Kardashian_West_2014.jpg
+
+166. Kylie Jenner: Kylie Jenner2 (cropped).png
+Hayu — CC BY 3.0 https://creativecommons.org/licenses/by/3.0
+https://commons.wikimedia.org/wiki/File:Kylie_Jenner2_%28cropped%29.png
+
+167. Oprah Winfrey: Oprah Winfrey 2016.jpg
+US Embassy South Africa — Public domain
+https://commons.wikimedia.org/wiki/File:Oprah_Winfrey_2016.jpg
+
+168. Steven Spielberg: MKr25402 Steven Spielberg (Berlinale 2023) (3x4 cropped).jpg
+Martin Kraft — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:MKr25402_Steven_Spielberg_%28Berlinale_2023%29_%283x4_cropped%29.jpg
+
+169. Martin Scorsese: Martin Scorsese-68749.jpg
+Harald Krichel — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Martin_Scorsese-68749.jpg
+
+170. Quentin Tarantino: Quentin Tarantino by Gage Skidmore.jpg
+Gage Skidmore — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+https://commons.wikimedia.org/wiki/File:Quentin_Tarantino_by_Gage_Skidmore.jpg
+
+171. Christopher Nolan: ChristopherNolan-byPhilipRomano (cropped).jpg
+PhilipRomano — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:ChristopherNolan-byPhilipRomano_%28cropped%29.jpg
+
+172. James Cameron: James Cameron at 53rd Saturn Awards 2026-01 (cropped).jpg
+Kevin Paul — CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+https://commons.wikimedia.org/wiki/File:James_Cameron_at_53rd_Saturn_Awards_2026-01_%28cropped%29.jpg
+
+173. Ridley Scott: Ridley Scott At BFI - BFI Southbank - Saturday 4th October 2025 (cropped).jpg
+Raph_PH — CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+https://commons.wikimedia.org/wiki/File:Ridley_Scott_At_BFI_-_BFI_Southbank_-_Saturday_4th_October_2025_%28cropped%29.jpg
+
+174. David Lynch: David Lynch (1990).jpg
+Alan Light / photo by Alan Light — CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+https://commons.wikimedia.org/wiki/File:David_Lynch_%281990%29.jpg
+
+175. Tim Burton: Tim Burton-63605.jpg
+Harald Krichel — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Tim_Burton-63605.jpg
+
+176. Pedro Almodóvar: Pedro Almodóvar-69720 (cropped).jpg
+Harald Krichel — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Pedro_Almod%C3%B3var-69720_%28cropped%29.jpg
+
+177. Hayao Miyazaki: HayaoMiyazakiCCJuly09.jpg
+Natasha Baucas at https://www.flickr.com/photos/sdnatasha/ — CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+https://commons.wikimedia.org/wiki/File:HayaoMiyazakiCCJuly09.jpg
+
+178. Guillermo del Toro: Guillermo del Toro at the 2026 Sundance Film Festival 01 (cropped).jpg
+Gabriel Brooks — CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+https://commons.wikimedia.org/wiki/File:Guillermo_del_Toro_at_the_2026_Sundance_Film_Festival_01_%28cropped%29.jpg
+
+179. Alfonso Cuarón: DisclaimerBFILFF101024 (88 of 113) (54062275143) (cropped).jpg
+Raph_PH — CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+https://commons.wikimedia.org/wiki/File:DisclaimerBFILFF101024_%2888_of_113%29_%2854062275143%29_%28cropped%29.jpg
+
+180. Greta Gerwig: Greta Gerwig at Barbie Movie Reception (headshot).jpg
+UKinUSA — CC BY-SA 2.5 https://creativecommons.org/licenses/by-sa/2.5
+https://commons.wikimedia.org/wiki/File:Greta_Gerwig_at_Barbie_Movie_Reception_%28headshot%29.jpg
+
+181. Sofia Coppola: Sofia Coppola at 82nd Venice International Film Festival-8 (cropped).jpg
+LucaFazPhoto — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Sofia_Coppola_at_82nd_Venice_International_Film_Festival-8_%28cropped%29.jpg
+
+182. Wes Anderson: Wes Anderson-7541 (cropped).jpg
+Harald Krichel — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Wes_Anderson-7541_%28cropped%29.jpg
+
+183. Albert Einstein: Albert Einstein Head cleaned.jpg
+Oren Jack Turner — Public domain
+https://commons.wikimedia.org/wiki/File:Albert_Einstein_Head_cleaned.jpg
+
+184. Steve Jobs: Steve Jobs Headshot 2010 (cropped 6).jpg
+Matthew Yohe / Matthew Yohe at en.wikipedia — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+https://commons.wikimedia.org/wiki/File:Steve_Jobs_Headshot_2010_%28cropped_6%29.jpg
+
+185. Marilyn Monroe: Monroecirca1953.jpg
+Bert Parry — Public domain
+https://commons.wikimedia.org/wiki/File:Monroecirca1953.jpg
+
+186. Audrey Hepburn: AudreyKHepburn.jpg
+Bud Fraker (1916-2002) [1] — Public domain
+https://commons.wikimedia.org/wiki/File:AudreyKHepburn.jpg
+
+187. Charlie Chaplin: Charlie Chaplin portrait Getty 1739411952.jpg
+Strauss-Peyton Studio — Public domain
+https://commons.wikimedia.org/wiki/File:Charlie_Chaplin_portrait_Getty_1739411952.jpg
+
+188. Bruce Lee: Bruce Lee as Chen Zhen (4x5 cropped).jpg
+National General Pictures (original photo); uploaded by User:999real, cropped by User:Wabbuh — Public domain
+https://commons.wikimedia.org/wiki/File:Bruce_Lee_as_Chen_Zhen_%284x5_cropped%29.jpg
+
+189. Frida Kahlo: Frida Kahlo, by Guillermo Kahlo.jpg
+Guillermo Kahlo — Public domain
+https://commons.wikimedia.org/wiki/File:Frida_Kahlo%2C_by_Guillermo_Kahlo.jpg
+
+190. Pablo Picasso: Pablo picasso 1.jpg
+Argentina. Revista Vea y Lea — Public domain
+https://commons.wikimedia.org/wiki/File:Pablo_picasso_1.jpg
+
+191. Salvador Dalí: Salvador Dalí 1939.jpg
+Van Vechten, Carl, 1880-1964. — Public domain
+https://commons.wikimedia.org/wiki/File:Salvador_Dal%C3%AD_1939.jpg
+
+192. Vincent van Gogh: Vincent van Gogh January 1873 (restored).jpg
+Jacobus Marinus Wilhelmus de Louw — Public domain
+https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_January_1873_%28restored%29.jpg
+
+193. Marie Curie: Marie Curie c. 1920s.jpg
+Henri Manuel — Public domain
+https://commons.wikimedia.org/wiki/File:Marie_Curie_c._1920s.jpg
+
+194. Nikola Tesla: Tesla circa 1890.jpeg
+Napoleon Sarony — Public domain
+https://commons.wikimedia.org/wiki/File:Tesla_circa_1890.jpeg
+
+195. Stephen Hawking: Stephen Hawking.StarChild.jpg
+NASA — Public domain
+https://commons.wikimedia.org/wiki/File:Stephen_Hawking.StarChild.jpg
+
+196. Neil deGrasse Tyson: NeildeGrasseTyson-byPhilipRomano.jpg
+PhilipRomano — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:NeildeGrasseTyson-byPhilipRomano.jpg
+
+197. Elon Musk: Elon Musk - 54820081119 (3x4 cropped, Rule of thirds).jpg
+Gage Skidmore — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Elon_Musk_-_54820081119_%283x4_cropped%2C_Rule_of_thirds%29.jpg
+
+198. Bill Gates: Bill Gates at the European Commission - P067383-987995 (cropped) 5.jpg
+Bogdan Hoyaux / European Union / © European Union, 2026 — CC BY 4.0 https://creativecommons.org/licenses/by/4.0
+https://commons.wikimedia.org/wiki/File:Bill_Gates_at_the_European_Commission_-_P067383-987995_%28cropped%29_5.jpg
+
+199. Mark Zuckerberg: P20260929DT-1655 (55561811540) (cropped 2).jpg
+The White House — Public domain
+https://commons.wikimedia.org/wiki/File:P20260929DT-1655_%2855561811540%29_%28cropped_2%29.jpg
+
+200. Jeff Bezos: 260202-D-PM193-2205 SECWAR Arsenal of Freedom Tour - Florida (3x4 cropped on Bezos and rotated).jpg
+SECWAR — Public domain
+https://commons.wikimedia.org/wiki/File:260202-D-PM193-2205_SECWAR_Arsenal_of_Freedom_Tour_-_Florida_%283x4_cropped_on_Bezos_and_rotated%29.jpg
+
+201. J.K. Rowling: J. K. Rowling 2010.jpg
+Daniel Ogren — CC BY 2.0 https://creativecommons.org/licenses/by/2.0
+https://commons.wikimedia.org/wiki/File:J._K._Rowling_2010.jpg
+
+202. Stephen King: Stephen King at the 2024 Toronto International Film Festival 2 (cropped).jpg
+Kevin Payravi — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Stephen_King_at_the_2024_Toronto_International_Film_Festival_2_%28cropped%29.jpg
+
+PNG sources: Brad Pitt-69858.jpg
+Harald Krichel — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Brad_Pitt-69858.jpg
+PNG: head / age / neck / eye0 / iris0 / sclera0 / brow0 / nose0 / nose1 / mouth0 / hair3
+
+PNG sources: Angelina Jolie-643531 (cropped).jpg
+Harald Krichel — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Angelina_Jolie-643531_%28cropped%29.jpg
+PNG: eye1 / iris1 / sclera1 / brow1 / nose2
+
+PNG sources: Keanu Reeves at TIFF 2025 02 (Cropped).jpg
+Gabriel Hutchinson — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Keanu_Reeves_at_TIFF_2025_02_%28Cropped%29.jpg
+PNG: hair5
+
+PNG sources: Gal Gadot by Gage Skidmore 3.jpg
+Gage Skidmore — CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0
+https://commons.wikimedia.org/wiki/File:Gal_Gadot_by_Gage_Skidmore_3.jpg
+PNG: hair7 / hair9
+
+PNG sources: Jason Momoa (43055621224) (cropped).jpg
+Gage Skidmore from Peoria, AZ, United States of America — CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0
+https://commons.wikimedia.org/wiki/File:Jason_Momoa_%2843055621224%29_%28cropped%29.jpg
+PNG: beard / goatee
+
+PNG sources: Pedro Pascal at the 2026 New York Film Festival-042.jpg
+Bryan Berlin — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Pedro_Pascal_at_the_2026_New_York_Film_Festival-042.jpg
+PNG: hair4 / mustache
+
+PNG sources: Cate Blanchett-63298 (cropped 2).jpg
+Harald Krichel — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:Cate_Blanchett-63298_%28cropped_2%29.jpg
+PNG: mouth2 / hair6
+
+PNG sources: KateWinslet (cropped).jpg
+Colleen Sturtevant — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:KateWinslet_%28cropped%29.jpg
+PNG: mouth1
+
+PNG sources: DanielRadcliffe-byPhilipRomano.jpg
+PhilipRomano — CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0
+https://commons.wikimedia.org/wiki/File:DanielRadcliffe-byPhilipRomano.jpg
+PNG: hair8
+
+PNG sources: Jsc2023e0016434 alt.jpg
+NASA Josh Valcarcel — Public domain
+https://commons.wikimedia.org/wiki/File:Jsc2023e0016434_alt.jpg
+PNG: hair2
+
+PNG sources: Douglas Hurley in 2018 (cropped).jpg
+NASA Robert Markowitz — Public domain
+https://commons.wikimedia.org/wiki/File:Douglas_Hurley_in_2018_%28cropped%29.jpg
+PNG: ear / eye2 / iris2 / sclera2 / brow2 / hair1
