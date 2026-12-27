@@ -162,43 +162,48 @@ func get_best(level_id: String) -> int:
 
 
 func complete_level(level: Dictionary, score: int, mode: String, index: int, total: int) -> Dictionary:
+	var s := clampi(score, 0, 100)
 	var level_id := String(level.get("id", "level_%d" % index))
 	var prev_best := get_best(level_id)
-	var new_record := score > prev_best
+	var new_record := s > prev_best
 	if new_record:
-		data["best_scores"][level_id] = score
+		data["best_scores"][level_id] = s
 
-	var s := clampi(score, 0, 100)
+	var outcome := {
+		"coins": 0,
+		"new_record": new_record,
+		"prev_best": prev_best,
+		"daily": false,
+		"daily_bonus": false,
+		"freeze_used": false,
+	}
+	# Повтор и повторно присланный результат кампании могут улучшить только рекорд.
+	var current_campaign := mode == "campaign" and index >= 0 and index < total \
+			and index == int(data["current_level"])
+	if not current_campaign and mode != "daily":
+		if new_record:
+			save_game()
+		return outcome
+
 	var earned := 20 + int(round(float(s) * float(s) / 100.0))
-	var daily_bonus := false
-	var daily := false
-
-	if mode == "daily":
+	if current_campaign:
+		data["current_level"] = index + 1
+	else:
 		check_daily_reset()
 		if not bool(data["daily_done"]):
 			earned *= 2
-			daily_bonus = true
-			daily = true
+			outcome["daily_bonus"] = true
+			outcome["daily"] = true
 			data["daily_done"] = true
 			data["daily_score"] = s
 		else:
 			earned = 0
-	elif mode == "campaign":
-		if index == int(data["current_level"]):
-			data["current_level"] = mini(index + 1, total)
 
 	data["coins"] = int(data["coins"]) + earned
-	var streak_info := register_play()
+	outcome["coins"] = earned
+	outcome["freeze_used"] = bool(register_play().get("freeze_used", false))
 	save_game()
-
-	return {
-		"coins": earned,
-		"new_record": new_record,
-		"prev_best": prev_best,
-		"daily": daily,
-		"daily_bonus": daily_bonus,
-		"freeze_used": bool(streak_info.get("freeze_used", false)),
-	}
+	return outcome
 
 
 func reset_progress() -> void:

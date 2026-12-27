@@ -345,6 +345,8 @@ func _load_level(index: int) -> void:
 		level_label.text = Loc.t("game_daily") + "  ·  ×2"
 	else:
 		level_label.text = Loc.t("game_level") % [index + 1, GameData.count()]
+		if GameData.session_mode == "replay":
+			level_label.text += "  ·  " + Loc.t("game_replay")
 
 	_update_coins()
 	_update_timer_label()
@@ -519,8 +521,8 @@ func _show_pause() -> void:
 	box.add_child(resume_button)
 
 	var menu_button := Button.new()
-	menu_button.text = Loc.t("game_to_menu")
-	UIKit.apply_button(menu_button, "ghost", 46, "house")
+	menu_button.text = Loc.t("game_levels") if GameData.session_mode == "replay" else Loc.t("game_to_menu")
+	UIKit.apply_button(menu_button, "ghost", 46, "grid" if GameData.session_mode == "replay" else "house")
 	menu_button.pressed.connect(_go_menu)
 	box.add_child(menu_button)
 
@@ -589,8 +591,11 @@ func _show_result(score_data: Dictionary, outcome: Dictionary, out_of_time: bool
 	header.add_theme_constant_override("separation", 12)
 	box.add_child(header)
 	header.add_child(UIKit.label(Loc.t("game_result"), 22, UIKit.TEXT))
+	var replay := GameData.session_mode == "replay"
 	if GameData.session_mode == "daily":
 		header.add_child(UIKit.label(Loc.t("game_daily_done"), 11, UIKit.SUCCESS))
+	elif replay:
+		header.add_child(UIKit.label(Loc.t("game_replay"), 11, UIKit.TEAL))
 	header.add_child(UIKit.spacer())
 	if out_of_time:
 		header.add_child(UIKit.label(Loc.t("game_out_of_time"), 12, UIKit.DANGER))
@@ -632,7 +637,8 @@ func _show_result(score_data: Dictionary, outcome: Dictionary, out_of_time: bool
 
 	var coins_chip := PanelContainer.new()
 	coins_chip.add_theme_stylebox_override("panel", UIKit.panel_style(UIKit.SURFACE2, 10))
-	var coins_label2 := UIKit.label(Loc.t("game_coins") % int(outcome["coins"]), 15, UIKit.ACCENT)
+	var reward_text := Loc.t("game_replay_note") if replay else Loc.t("game_coins") % int(outcome["coins"])
+	var coins_label2 := UIKit.label(reward_text, 15, UIKit.MUTED if replay else UIKit.ACCENT)
 	coins_chip.add_child(UIKit.margins(coins_label2, 14, 8, 14, 8))
 	footer.add_child(coins_chip)
 
@@ -648,14 +654,21 @@ func _show_result(score_data: Dictionary, outcome: Dictionary, out_of_time: bool
 	footer.add_child(UIKit.spacer())
 
 	var menu_button := Button.new()
-	menu_button.text = Loc.t("game_menu")
+	menu_button.text = Loc.t("game_levels") if replay else Loc.t("game_menu")
 	menu_button.custom_minimum_size = Vector2(160, 50)
-	UIKit.apply_button(menu_button, "ghost", 50, "house")
+	UIKit.apply_button(menu_button, "ghost", 50, "grid" if replay else "house")
 	menu_button.pressed.connect(_go_menu)
 	footer.add_child(menu_button)
 
 	var can_continue := GameData.session_mode == "campaign" and level_index + 1 < GameData.count()
-	if can_continue:
+	if replay:
+		var retry_button := Button.new()
+		retry_button.text = Loc.t("game_retry")
+		retry_button.custom_minimum_size = Vector2(190, 50)
+		UIKit.apply_button(retry_button, "accent", 50, "rotate-ccw")
+		retry_button.pressed.connect(_on_retry_pressed)
+		footer.add_child(retry_button)
+	elif can_continue:
 		var next_button := Button.new()
 		next_button.text = Loc.t("game_next")
 		next_button.custom_minimum_size = Vector2(190, 50)
@@ -762,14 +775,20 @@ func _on_next_pressed() -> void:
 		_go_menu()
 		return
 	var next_index := level_index + 1
-	if next_index >= GameData.count():
+	if not GameData.start_level(next_index):
 		_go_menu()
 		return
-	GameData.session_index = next_index
 	_load_level(next_index)
 
 
+func _on_retry_pressed() -> void:
+	if not finished or not is_instance_valid(result_layer) or GameData.session_mode != "replay":
+		return
+	_load_level(level_index)
+
+
 func _go_menu() -> void:
+	GameData.return_to_level = level_index if GameData.session_mode == "replay" else -1
 	GameData.session_active = false
 	get_tree().change_scene_to_file("res://scenes/main_menu.tscn")
 

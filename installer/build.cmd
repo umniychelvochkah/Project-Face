@@ -8,7 +8,7 @@ if not exist "%compiler%" (
   echo ERROR: Missing portable NSIS compiler: "%compiler%" 1>&2
   exit /b 1
 )
-for %%F in ("Project Face 0.4.2.exe" "icon.ico" "PHOTO_CREDITS.txt" "THIRD_PARTY.txt") do (
+for %%F in ("Project Face 0.4.3.exe" "icon.ico" "PHOTO_CREDITS.txt" "THIRD_PARTY.txt") do (
   if not exist "%~dp0..\%%~F" (
     echo ERROR: Missing required input: "%~dp0..\%%~F" 1>&2
     exit /b 1
@@ -22,4 +22,4 @@ set "TEMP=%~dp0"
 set "TMP=%TEMP%"
 "%compiler%" /NOCONFIG /INPUTCHARSET UTF8 /WX /V3 "%~dp0setup.nsi"
 if errorlevel 1 exit /b 1
-echo Created "%~dp0..\Project Face Setup 0.4.2.exe"
+echo Created "%~dp0..\Project Face Setup 0.4.3.exe"

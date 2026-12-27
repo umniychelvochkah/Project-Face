@@ -4,6 +4,9 @@ const UIKit = preload("res://scripts/ui_kit.gd")
 
 var settings_layer: Control
 var reset_layer: Control
+var levels_layer: Control
+var levels_button: Button
+var menu_layout: MarginContainer
 
 
 func _ready() -> void:
@@ -13,6 +16,10 @@ func _ready() -> void:
 
 	_build_background()
 	_build_layout()
+	if GameData.return_to_level >= 0:
+		var index := GameData.return_to_level
+		GameData.return_to_level = -1
+		_open_levels(index)
 
 
 func _build_background() -> void:
@@ -26,17 +33,17 @@ func _build_background() -> void:
 
 
 func _build_layout() -> void:
-	var margin := MarginContainer.new()
-	UIKit.full_rect(margin)
-	margin.add_theme_constant_override("margin_left", 52)
-	margin.add_theme_constant_override("margin_right", 52)
-	margin.add_theme_constant_override("margin_top", 42)
-	margin.add_theme_constant_override("margin_bottom", 38)
-	add_child(margin)
+	menu_layout = MarginContainer.new()
+	UIKit.full_rect(menu_layout)
+	menu_layout.add_theme_constant_override("margin_left", 52)
+	menu_layout.add_theme_constant_override("margin_right", 52)
+	menu_layout.add_theme_constant_override("margin_top", 42)
+	menu_layout.add_theme_constant_override("margin_bottom", 38)
+	add_child(menu_layout)
 
 	var row := HBoxContainer.new()
 	row.add_theme_constant_override("separation", 48)
-	margin.add_child(row)
+	menu_layout.add_child(row)
 
 	var left := UIKit.vbox(0)
 	left.size_flags_horizontal = Control.SIZE_EXPAND_FILL
@@ -217,18 +224,134 @@ func _build_campaign_card(parent: VBoxContainer) -> void:
 	var progress_label := UIKit.label(Loc.t("menu_progress") % [current, total], 10, UIKit.MUTED)
 	box.add_child(progress_label)
 
-	var action := Button.new()
-	action.custom_minimum_size.y = 50
-	if complete:
-		action.text = Loc.t("menu_campaign_done")
-		action.disabled = true
-		UIKit.apply_button(action, "ghost", 50, "play")
-	else:
+	var actions := UIKit.hbox(10)
+	box.add_child(actions)
+	if not complete:
+		var action := Button.new()
+		action.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		action.text = Loc.t("menu_start") if current == 0 else Loc.t("menu_continue")
 		UIKit.apply_button(action, "accent", 50, "play")
 		action.add_theme_font_size_override("font_size", 16)
 		action.pressed.connect(_start_campaign)
-	box.add_child(action)
+		actions.add_child(action)
+
+	levels_button = Button.new()
+	levels_button.text = Loc.t("menu_levels")
+	levels_button.custom_minimum_size.x = 146
+	if complete:
+		levels_button.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	UIKit.apply_button(levels_button, "accent" if complete else "ghost", 50, "grid")
+	levels_button.pressed.connect(_open_levels)
+	actions.add_child(levels_button)
+
+
+func _open_levels(index: int = -1) -> void:
+	if is_instance_valid(levels_layer) or is_instance_valid(settings_layer):
+		return
+	var total := GameData.count()
+	var current := clampi(int(Save.data["current_level"]), 0, total)
+	menu_layout.focus_behavior_recursive = Control.FOCUS_BEHAVIOR_DISABLED
+	levels_layer = _make_overlay()
+	var center := CenterContainer.new()
+	UIKit.full_rect(center)
+	levels_layer.add_child(center)
+	var card := PanelContainer.new()
+	card.custom_minimum_size = Vector2(964, 610)
+	card.add_theme_stylebox_override("panel", UIKit.panel_style(UIKit.SURFACE, 20, UIKit.SURFACE3, 1))
+	center.add_child(card)
+	var box := UIKit.vbox(12)
+	card.add_child(UIKit.margins(box, 26, 20, 26, 22))
+
+	var header := UIKit.hbox(18)
+	box.add_child(header)
+	header.add_child(UIKit.label(Loc.t("menu_levels"), 24))
+	header.add_child(UIKit.spacer())
+	header.add_child(UIKit.label(Loc.t("menu_progress") % [current, total], 13, UIKit.TEAL))
+	var close := Button.new()
+	close.tooltip_text = Loc.t("menu_close")
+	close.custom_minimum_size.x = 40
+	UIKit.apply_button(close, "ghost", 40, "x")
+	close.pressed.connect(_close_levels)
+	header.add_child(close)
+	box.add_child(UIKit.label(Loc.t("menu_levels_hint"), 14, UIKit.MUTED))
+
+	var scroll := ScrollContainer.new()
+	scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
+	scroll.size_flags_vertical = Control.SIZE_EXPAND_FILL
+	scroll.follow_focus = true
+	box.add_child(scroll)
+	var grid := GridContainer.new()
+	grid.name = "LevelGrid"
+	grid.columns = 10
+	grid.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	grid.add_theme_constant_override("h_separation", 9)
+	grid.add_theme_constant_override("v_separation", 9)
+	scroll.add_child(grid)
+	for i in total:
+		grid.add_child(_level_button(i, current))
+	add_child(levels_layer)
+
+	# Прокручиваем после расчёта размеров сетки и полосы прокрутки.
+	await get_tree().process_frame
+	if not is_instance_valid(scroll) or not is_instance_valid(levels_layer):
+		return
+	var target := clampi(current if index < 0 else index, 0, total - 1)
+	var selected := grid.get_child(target) as Button
+	selected.grab_focus()
+	scroll.scroll_vertical = roundi(selected.position.y - (scroll.size.y - selected.size.y) * 0.5)
+
+
+func _level_button(index: int, current: int) -> Button:
+	var button := Button.new()
+	button.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	button.disabled = index > current
+	UIKit.apply_button(button, "accent" if index == current else "ghost", 70)
+	var content := UIKit.vbox(4)
+	content.alignment = BoxContainer.ALIGNMENT_CENTER
+	content.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	button.add_child(content)
+	UIKit.full_rect(content)
+	var color := UIKit.ACCENT_DARK if index == current else UIKit.TEXT
+	if button.disabled:
+		color = UIKit.MUTED.darkened(0.18)
+		button.focus_mode = Control.FOCUS_NONE
+		button.add_theme_stylebox_override("disabled", UIKit.panel_style(UIKit.BG2, 12))
+	else:
+		button.pressed.connect(_select_level.bind(index))
+	var number := UIKit.label(str(index + 1), 20, color)
+	number.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	content.add_child(number)
+	if index < current:
+		var best := Save.get_best(GameData.get_level(index).id)
+		var rating := UIKit.stars(3, 16)
+		rating.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		UIKit.fill_stars(rating, FaceScoring.stars(best))
+		content.add_child(rating)
+		button.tooltip_text = Loc.t("menu_best_score") % best
+	else:
+		var mark := TextureRect.new()
+		mark.texture = UIKit.icon("lock" if button.disabled else "play")
+		mark.modulate = color
+		mark.size_flags_horizontal = Control.SIZE_SHRINK_CENTER
+		mark.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		content.add_child(mark)
+		button.tooltip_text = Loc.t("menu_locked" if button.disabled else "menu_level_of")
+		if not button.disabled:
+			button.tooltip_text = button.tooltip_text % [index + 1, GameData.count()]
+	return button
+
+
+func _select_level(index: int) -> void:
+	if GameData.start_level(index):
+		get_tree().change_scene_to_file("res://scenes/game.tscn")
+
+
+func _close_levels() -> void:
+	if is_instance_valid(levels_layer):
+		levels_layer.queue_free()
+		levels_layer = null
+		menu_layout.focus_behavior_recursive = Control.FOCUS_BEHAVIOR_INHERITED
+		levels_button.grab_focus()
 
 
 func _build_daily_card(parent: VBoxContainer) -> void:
@@ -443,6 +566,10 @@ func _make_overlay() -> Control:
 
 func _unhandled_input(event: InputEvent) -> void:
 	if not event.is_action_pressed("ui_cancel"):
+		return
+	if is_instance_valid(levels_layer):
+		_close_levels()
+		get_viewport().set_input_as_handled()
 		return
 	if is_instance_valid(reset_layer):
 		_close_reset()

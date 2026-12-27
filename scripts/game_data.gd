@@ -10,6 +10,7 @@ var levels: Array = []
 var session_mode := "campaign"
 var session_index := 0
 var session_active := false
+var return_to_level: int = -1
 
 
 func _ready() -> void:
@@ -67,16 +68,27 @@ func get_level(index: int) -> Dictionary:
 	return levels[clampi(index, 0, levels.size() - 1)]
 
 
-func start_campaign() -> void:
-	session_mode = "campaign"
-	session_index = clampi(int(Save.data["current_level"]), 0, maxi(count() - 1, 0))
+func start_level(index: int) -> bool:
+	var current := int(Save.data["current_level"])
+	if index < 0 or index >= count() or index > current:
+		return false
+	session_mode = "campaign" if index == current else "replay"
+	session_index = index
 	session_active = true
+	return_to_level = -1
+	return true
+
+
+func start_campaign() -> void:
+	# После завершения кампании последний уровень доступен только как повтор.
+	start_level(mini(int(Save.data["current_level"]), count() - 1))
 
 
 func start_daily() -> void:
 	session_mode = "daily"
 	session_index = get_daily_index()
 	session_active = true
+	return_to_level = -1
 
 
 func get_daily_index() -> int:

@@ -12,21 +12,21 @@ ShowUninstDetails show
 !include LogicLib.nsh
 !include Win\COM.nsh
 
-!define GAME "Project Face 0.4.2.exe"
+!define GAME "Project Face 0.4.3.exe"
 !define REMOVE "Uninstall Project Face.exe"
-!define KEY "Software\Microsoft\Windows\CurrentVersion\Uninstall\ProjectFace-0.4.2"
-!define MENU "$SMPROGRAMS\Project Face 0.4.2.lnk"
-!define DESKTOP "$DESKTOP\Project Face 0.4.2.lnk"
+!define KEY "Software\Microsoft\Windows\CurrentVersion\Uninstall\ProjectFace-0.4.3"
+!define MENU "$SMPROGRAMS\Project Face 0.4.3.lnk"
+!define DESKTOP "$DESKTOP\Project Face 0.4.3.lnk"
 !define ROOT "${__FILEDIR__}\.."
-Name "Project Face 0.4.2"
-OutFile "${ROOT}\Project Face Setup 0.4.2.exe"
-InstallDir "$LOCALAPPDATA\Programs\Project Face 0.4.2"
-BrandingText "Project Face   /   0.4.2"
-VIProductVersion 0.4.2.0
+Name "Project Face 0.4.3"
+OutFile "${ROOT}\Project Face Setup 0.4.3.exe"
+InstallDir "$LOCALAPPDATA\Programs\Project Face 0.4.3"
+BrandingText "Project Face   /   0.4.3"
+VIProductVersion 0.4.3.0
 VIAddVersionKey /LANG=1033 ProductName "Project Face"
-VIAddVersionKey /LANG=1033 FileDescription "Project Face 0.4.2 Setup"
-VIAddVersionKey /LANG=1033 FileVersion "0.4.2.0"
-VIAddVersionKey /LANG=1033 ProductVersion "0.4.2"
+VIAddVersionKey /LANG=1033 FileDescription "Project Face 0.4.3 Setup"
+VIAddVersionKey /LANG=1033 FileVersion "0.4.3.0"
+VIAddVersionKey /LANG=1033 ProductVersion "0.4.3"
 VIAddVersionKey /LANG=1033 LegalCopyright "Project Face contributors"
 
 !define MUI_ICON "${ROOT}\icon.ico"
@@ -39,7 +39,7 @@ VIAddVersionKey /LANG=1033 LegalCopyright "Project Face contributors"
 !define MUI_WELCOMEFINISHPAGE_BITMAP "${__FILEDIR__}\panel.bmp"
 !define MUI_UNWELCOMEFINISHPAGE_BITMAP "${__FILEDIR__}\panel.bmp"
 !define MUI_ABORTWARNING
-!define MUI_WELCOMEPAGE_TITLE "Project Face 0.4.2"
+!define MUI_WELCOMEPAGE_TITLE "Project Face 0.4.3"
 !define MUI_WELCOMEPAGE_TEXT "$(Intro)"
 !define MUI_PAGE_CUSTOMFUNCTION_SHOW WelcomeStyle
 !insertmacro MUI_PAGE_WELCOME
@@ -66,7 +66,7 @@ Page custom Shortcuts
 !macroend
 !insertmacro Text Intro "Can you recreate a face from memory?$\r$\n$\r$\nChoose an installation folder, then decide where to add shortcuts. The game will be installed for your Windows account only.$\r$\n$\r$\nSelect Next to begin." "Сможете воссоздать лицо по памяти?$\r$\n$\r$\nВыберите папку для игры и укажите, где создать ярлыки. Игра будет установлена только для вашей учётной записи Windows.$\r$\n$\r$\nНажмите «Далее», чтобы начать."
 !insertmacro Text Ready "Ready to play" "Игра установлена"
-!insertmacro Text Complete "Project Face 0.4.2 is installed. Select Finish to close setup." "Project Face 0.4.2 установлена. Нажмите «Готово», чтобы закрыть программу установки."
+!insertmacro Text Complete "Project Face 0.4.3 is installed. Select Finish to close setup." "Project Face 0.4.3 установлена. Нажмите «Готово», чтобы закрыть программу установки."
 !insertmacro Text Play "Launch Project Face" "Запустить Project Face"
 !insertmacro Text ShortTitle "Game shortcuts" "Ярлыки игры"
 !insertmacro Text ShortInfo "Choose where to launch Project Face." "Выберите, откуда запускать Project Face."
@@ -75,7 +75,7 @@ Page custom Shortcuts
 !insertmacro Text Location "Installation folder" "Папка установки"
 !insertmacro Text Optional "Both shortcuts are optional. You can also start the game directly from the installation folder." "Оба ярлыка необязательны. Игру также можно запускать прямо из папки установки."
 !insertmacro Text BadFolder "Choose an empty folder so existing files are not overwritten." "Выберите пустую папку, чтобы не перезаписать существующие файлы."
-!insertmacro Text MoveFirst "To change folders, uninstall the existing copy of Project Face 0.4.2 first." "Чтобы сменить папку, сначала удалите установленную копию Project Face 0.4.2."
+!insertmacro Text MoveFirst "To change folders, uninstall the existing copy of Project Face 0.4.3 first." "Чтобы сменить папку, сначала удалите установленную копию Project Face 0.4.3."
 !insertmacro Text WrongOS "Project Face requires 64-bit Windows." "Для Project Face нужна 64-разрядная версия Windows."
 !insertmacro Text CopyGame "Installing game files and credits…" "Установка игры и сведений об авторах…"
 !insertmacro Text Register "Setting up the uninstaller…" "Настройка программы удаления…"
@@ -233,8 +233,8 @@ Section "Project Face"
   File "${ROOT}\THIRD_PARTY.txt"
   DetailPrint "$(Register)"
   WriteUninstaller "$INSTDIR\${REMOVE}"
-  WriteRegStr HKCU "${KEY}" "DisplayName" "Project Face 0.4.2"
-  WriteRegStr HKCU "${KEY}" "DisplayVersion" "0.4.2"
+  WriteRegStr HKCU "${KEY}" "DisplayName" "Project Face 0.4.3"
+  WriteRegStr HKCU "${KEY}" "DisplayVersion" "0.4.3"
   WriteRegStr HKCU "${KEY}" "DisplayIcon" '"$INSTDIR\icon.ico"'
   WriteRegStr HKCU "${KEY}" "InstallLocation" "$INSTDIR"
   WriteRegStr HKCU "${KEY}" "UninstallString" '"$INSTDIR\${REMOVE}"'
